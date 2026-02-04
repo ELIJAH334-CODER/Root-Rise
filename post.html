@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Story | Root & Rise</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Root & Rise</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-lg-3">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="post.html">Stories</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+            <li class="nav-item">
+              <button class="light-dark-toggle" data-theme-toggle>
+                <span>Dark Mode</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="py-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="text-center" data-aos="fade-up">
+              <p class="text-uppercase text-muted">Feature Story</p>
+              <h1 class="display-5 fw-semibold mb-3">
+                The River Kept Our Secrets Until Morning
+              </h1>
+              <div class="story-meta justify-content-center mb-4">
+                <span>By Liora Camden</span>
+                <span>12 min read</span>
+                <span>June 14, 2024</span>
+              </div>
+              <div class="d-flex justify-content-center gap-3 mb-4">
+                <button class="btn-ginger">Like</button>
+                <button class="btn btn-outline-dark rounded-pill">Share</button>
+              </div>
+            </div>
+            <img
+              src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80"
+              class="img-fluid rounded-4 mb-4"
+              alt="River between mountains"
+              data-aos="zoom-in"
+            />
+
+            <article class="fs-5" data-aos="fade-up">
+              <p>
+                When the first sun bled across the valley, the river finally released the
+                names we whispered to it all summer. We had stood on the bank and watched
+                the current carry the memories we weren’t ready to hold. That morning, the
+                light felt like forgiveness.
+              </p>
+              <p>
+                We traced the shoreline in bare feet, letting the water chase us. Every
+                stone held an echo of the stories we would someday tell. The elders said the
+                river listened best at dawn, when the world was quiet enough to hear itself.
+              </p>
+              <div class="highlight my-4" data-aos="fade-right">
+                <p class="mb-0">
+                  “Stories bloom when the listener stays long enough to let them unfold.”
+                </p>
+              </div>
+              <p>
+                By midday, the village was awake. We carried the first catch into the
+                marketplace, trading in laughter and small touches that meant: we are here,
+                we survived, we remember. Every ritual became a letter, every glance a note
+                passed between the lines.
+              </p>
+              <p class="pull-quote" data-aos="fade-left">
+                We were never meant to outrun the river. We were meant to learn its
+                patience.
+              </p>
+              <p>
+                The last light settled in the water like copper. We sat on the pier and let
+                our reflections dissolve, making room for the stories yet to arrive. And
+                when we finally left, the river kept its promise to hold the silence for us.
+              </p>
+            </article>
+
+            <section class="mt-5" data-aos="fade-up">
+              <h4 class="fw-semibold">Comments</h4>
+              <div class="border rounded-4 p-4 mb-4">
+                <p class="mb-1 fw-semibold">Serena</p>
+                <p class="text-muted mb-0">
+                  This story felt like a sunrise. I could hear the water in every line.
+                </p>
+              </div>
+              <form class="border rounded-4 p-4">
+                <div class="mb-3">
+                  <label class="form-label">Leave a note</label>
+                  <textarea class="form-control" rows="4"></textarea>
+                </div>
+                <button class="btn-ginger" type="submit">Post Comment</button>
+              </form>
+            </section>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="py-5">
+      <div class="container">
+        <div class="text-center text-muted">Stay with the story · Root & Rise</div>
+      </div>
+    </footer>
+
+    <button class="scroll-top" aria-label="Scroll to top">
+      ↑
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init({ once: true, duration: 800, easing: "ease-out" });
+    </script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
